@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Test Suite" verbose="1">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.orangehrm.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Employee Tests">
+        <classes>
+            <class name="com.orangehrm.tests.EmployeeTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-05T11:38:22 CLT" name="OrangeHRM Test Suite" finished-at="2026-04-05T11:41:42 CLT" duration-ms="200755">
+    <groups>
+    </groups>
+    <test started-at="2026-04-05T11:38:22 CLT" name="Login Tests" finished-at="2026-04-05T11:40:03 CLT" duration-ms="101734">
+      <class name="com.orangehrm.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:38:22 CLT" name="setUp" finished-at="2026-04-05T11:38:38 CLT" duration-ms="16623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyFields()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:38:38 CLT" name="testEmptyFields" description="Login fallido con campos vacíos" finished-at="2026-04-05T11:38:42 CLT" duration-ms="3543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:38:42 CLT" name="tearDown" finished-at="2026-04-05T11:38:42 CLT" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:38:42 CLT" name="setUp" finished-at="2026-04-05T11:38:59 CLT" duration-ms="16235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:38:59 CLT" name="testInvalidPassword" description="Login fallido con contraseña incorrecta" finished-at="2026-04-05T11:39:08 CLT" duration-ms="9356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:08 CLT" name="tearDown" finished-at="2026-04-05T11:39:08 CLT" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:08 CLT" name="setUp" finished-at="2026-04-05T11:39:28 CLT" duration-ms="19513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidUsername()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:28 CLT" name="testInvalidUsername" description="Login fallido con usuario incorrecto" finished-at="2026-04-05T11:39:31 CLT" duration-ms="3140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:31 CLT" name="tearDown" finished-at="2026-04-05T11:39:31 CLT" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:31 CLT" name="setUp" finished-at="2026-04-05T11:39:56 CLT" duration-ms="25084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:39:56 CLT" name="testValidLogin" description="Login exitoso con credenciales válidas" finished-at="2026-04-05T11:40:03 CLT" duration-ms="7050" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.LoginTest@2af004b]" started-at="2026-04-05T11:40:03 CLT" name="tearDown" finished-at="2026-04-05T11:40:03 CLT" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.orangehrm.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-05T11:40:03 CLT" name="Employee Tests" finished-at="2026-04-05T11:41:42 CLT" duration-ms="98991">
+      <class name="com.orangehrm.tests.EmployeeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:03 CLT" name="setUp" finished-at="2026-04-05T11:40:14 CLT" duration-ms="10747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:14 CLT" name="loginBeforeTest" finished-at="2026-04-05T11:40:17 CLT" duration-ms="2694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testAddNewEmployee()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:17 CLT" name="testAddNewEmployee" description="Agregar un nuevo empleado" finished-at="2026-04-05T11:40:27 CLT" duration-ms="10556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewEmployee -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:27 CLT" name="tearDown" finished-at="2026-04-05T11:40:28 CLT" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:28 CLT" name="setUp" finished-at="2026-04-05T11:40:43 CLT" duration-ms="15450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:43 CLT" name="loginBeforeTest" finished-at="2026-04-05T11:40:47 CLT" duration-ms="3528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testEmployeeListHasRecords()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:47 CLT" name="testEmployeeListHasRecords" description="El listado de empleados tiene registros" finished-at="2026-04-05T11:40:56 CLT" duration-ms="9414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmployeeListHasRecords -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:56 CLT" name="tearDown" finished-at="2026-04-05T11:40:56 CLT" duration-ms="282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:40:56 CLT" name="setUp" finished-at="2026-04-05T11:41:10 CLT" duration-ms="14113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:10 CLT" name="loginBeforeTest" finished-at="2026-04-05T11:41:14 CLT" duration-ms="3261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testNavigateToAddEmployee()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:14 CLT" name="testNavigateToAddEmployee" description="Navegar a la página de agregar empleado" finished-at="2026-04-05T11:41:20 CLT" duration-ms="6405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigateToAddEmployee -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:20 CLT" name="tearDown" finished-at="2026-04-05T11:41:20 CLT" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:20 CLT" name="setUp" finished-at="2026-04-05T11:41:33 CLT" duration-ms="12815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:33 CLT" name="loginBeforeTest" finished-at="2026-04-05T11:41:37 CLT" duration-ms="4280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testNavigateToEmployeeList()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:37 CLT" name="testNavigateToEmployeeList" description="Navegar al listado de empleados" finished-at="2026-04-05T11:41:42 CLT" duration-ms="4599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigateToEmployeeList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.tests.EmployeeTest@792b749c]" started-at="2026-04-05T11:41:42 CLT" name="tearDown" finished-at="2026-04-05T11:41:42 CLT" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.orangehrm.tests.EmployeeTest -->
+    </test> <!-- Employee Tests -->
+  </suite> <!-- OrangeHRM Test Suite -->
+</testng-results>
